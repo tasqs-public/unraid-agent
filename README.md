@@ -77,7 +77,7 @@ If your unRAID build lists an **ntfy** agent on the Agents tab, that works witho
 
 ## Development
 
-`Tasqs.sh` is the single source. `./build.sh` generates `plugin/Tasqs.xml` (the Agents-tab template — the config block becomes unRAID's `{0}` marker plus a mapping from the GUI fields) and `plugin/tasqs.plg` (the manifest, MD5-pinned to the committed files, so run it and commit the output after every change). `bash test/run.sh` runs 47 checks against a fake `curl`: the script directly, and the generated template with `{0}` substituted the way unRAID does it (key modes, prefix stripping, resolve detection, encoding, signing, the Test button's no-env run, exit codes). The server side of the contract is documented at [tasqs.com/api-documentation.php#webhooks](https://tasqs.com/api-documentation.php#webhooks).
+`Tasqs.sh` is the single source. `./build.sh` generates `plugin/Tasqs.xml` (the Agents-tab template, the config block becomes unRAID's `{0}` marker plus a mapping from the GUI fields) and `plugin/tasqs.plg` (the manifest, MD5-pinned to the committed files, so run it and commit the output after every change). `bash test/run.sh` runs 47 checks against a fake `curl`: the script directly, and the generated template with `{0}` substituted the way unRAID does it (key modes, prefix stripping, resolve detection, encoding, signing, the Test button's no-env run, exit codes). The server side of the contract is documented at [tasqs.com/api-documentation.php#webhooks](https://tasqs.com/api-documentation.php#webhooks).
 
 ## Licence
 
